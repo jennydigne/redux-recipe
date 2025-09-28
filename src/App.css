@@ -1,0 +1,64 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(#67b392, #99bfaf);
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  list-style: none;
+}
+
+#home-header {
+  margin-top: 40px;
+}
+
+#favorites-heading {
+  margin-top: 40px;
+  font-size: 20px;
+}
+
+#recipe-heading {
+  font-size: 24px;
+}
+
+.favorite-btn {
+  background-color: transparent;
+  border: none;
+  margin-left: 5px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+img {
+  border: 1px solid lightgray;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+}
+
+.link:visited {
+  color: black;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
